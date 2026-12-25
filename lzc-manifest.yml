@@ -8,8 +8,8 @@ application:
       backend: http://shoebox:3000/
 services:
   shoebox:
-    # upstream: ghcr.io/devclef/shoebox:latest@sha256:a6a84a41a2efd83a7061fdef13b802f94c0da29ab78183ec7b00361db9cd6dca
-    image: registry.lazycat.cloud/czyt/devclef/shoebox:a7aeb9eaf2901deb
+    # upstream: ghcr.io/devclef/shoebox:latest@sha256:65dbea493fc97e96aeb44ddeb4894ea10e874aac94644234eefee2c08eefb5c6
+    image: registry.lazycat.cloud/czyt/devclef/shoebox:a7ef8a3bbf1bd65d
     environment:
       - SERVER_HOST=0.0.0.0
       - SERVER_PORT=3000
